@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harmoni Create Room</title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="CSS/bootstrap.min.css">
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="CSS/Header.css">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+    <!--------------------------------- Header ------------------------------>
+    <section>
+        <div class="container">
+            <div class="navbar-top">
+                <div class="social-link ic">
+                    <a href="#"><i class="fa-brands fa-facebook-f fa-xl"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter fa-xl"></i></a>
+                    <a href="#"><i class="fa-brands fa-google-plus-g fa-xl"></i></a>
+                </div>
+                <div class="logo">
+                    <a class="navbar-brand" href="home.html">
+                        <img id="logo" src="images/logoBlack.png" width="150px">
+                    </a>
+                </div>
+                <i class="fa-regular fa-moon fa-xl" wid id="ModeIcon"></i>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <nav class="navbar navbar-expand-md" id="navbar-color">
+            <div class="container">
+                <div class="collapse navbar-collapse" id="">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="howitworks.html">How it
+                                Works</a></li>
+                        <li class="nav-item"><a class="nav-link" href="index.html">3D Creation</a>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">AI</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </section>
+    <!--------------------------------- Body ------------------------------>
+
+    <div id="viewContainer">
+        <canvas id="drawingCanvas" width="1200" height="600"></canvas>
+    </div>
+    <div id="buttonContainer">
+        <div id="customDropdown" class="dropdown">
+            <button class="dropbtn">Select A Furniture</button>
+            <div id="dropdownContent" class="dropdown-content"></div>
+        </div>
+        <button id="D2Button">2D View</button>
+        <button id="D3Button">3D View</button>
+        <button id="toggle-controls">Toggle Controls</button>
+        <button id="resetCamera">Reset Camera</button>
+        <button id="clearShapes">Clear All Shapes</button>
+        <button id="clear-furniture">Clear All Furniture</button>
+        <div class="row">
+            <button id="newOne">New</button>
+            <button id="saveButton">Save</button>
+            <button id="loadButton">Load</button>
+        </div>
+        <input type="file" id="fileInput" style="display: none;" />
+    </div>
+    <div id="notes">
+        <button style="border: none;">
+            <div id="notes2d">
+                <h5>Notes</h5>
+                <p>Start a new shape on double-click</p>
+                <hr>
+            </div>
+        </button>
+        <button style="border: none;">
+            <div id="notes3d">
+                <h5>Notes</h5>
+                <p><b>'T' - 'R' - 'S'</b> key to change <br> 'Translate' - 'Rotate' - 'Scale' mode</p>
+                <hr>
+                <p><b>'X' - 'Y' - 'Z'</b> key to toggle visibility</p>
+                <hr>
+                <p><b>'+' - '-'</b> key to change controls size</p>
+                <hr>
+                <p><b>'Shift'</b> key to snap values</p>
+                <hr>
+                <p><b>'Spacebar'</b> key to on/off Controls</p>
+                <hr>
+            </div>
+        </button>
+    </div>
+
+
+    <!--------------------------------- Footer ------------------------------>
+    <footer class="">
+        <section class="">
+            <div class="container text-center  text-md-center mt-5">
+                <!-- Grid row -->
+                <div class="row mt-3">
+                    <!-- Grid column -->
+                    <div class="mainfooter col-md-3 col-lg-4 col-xl-3 mx-auto mb-4 my-5">
+                        <!-- Content -->
+                        <h6 class="text-uppercase fw-bold mb-4 "><i class="fas fa-gem me-3"></i>Harmoni</h6>
+                        <p>
+                            Automatically generate photo-like images of your desired spaces
+                            in seconds. Unleash the most advanced AI interior design tool to
+                            boost your productivity.
+                        </p>
+
+                        <div>
+                            <a href="" class="me-4 text-reset"><i class="fab fa-facebook"></i></a>
+                            <a href="" class="me-4 text-reset"><i class="fab fa-twitter"></i></a>
+                            <a href="" class="me-4 text-reset"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4 my-5">
+                        <h6 class="text-uppercase fw-bold mb-4">Navigate</h6>
+                        <p><a href="#" class="text-reset">Home</a></p>
+                        <p><a href="#" class="text-reset">Pricing</a></p>
+                        <p><a href="#" class="text-reset">Login</a></p>
+                        <p><a href="#" class="text-reset">SignUp</a></p>
+                    </div>
+
+                    <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4 my-5">
+                        <h6 class="text-uppercase fw-bold mb-4">support Us</h6>
+                        <p><a href="#" class="text-reset">FAQ</a></p>
+                        <p><a href="#" class="text-reset">Contact Us</a></p>
+                        <p><a href="#" class="text-reset">Support Center</a></p>
+                        <p><a href="#" class="text-reset">Security</a></p>
+                    </div>
+                    <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4 my-5">
+                        <h6 class="text-uppercase fw-bold mb-4">services</h6>
+                        <p><a href="#" class="text-reset">Kitchen</a></p>
+                        <p><a href="#" class="text-reset">Bedroom</a></p>
+                        <p><a href="#" class="text-reset">Bathroom</a></p>
+                        <p><a href="#" class="text-reset">Living Room</a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="text-center p-4">
+            © Copyright Harmony. All Rights Reserved
+        </div>
+    </footer>
+
+    
+    <script type="module" src="./js/main.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="./js/Header&Footer.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    background-color: var(--primary);
+    color: var(--secondary);
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--primary);
+    color: var(--secondary);
+}
+
+#buttonContainer{
+    position: absolute;
+    top: 155px;
+    right: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#notes{
+    position:absolute;
+    top: 380px;
+    width: 270px;
+    right: 10px;
+    display: flex;
+    flex-direction: column;
+}
+#notes3d{
+    position:absolute;
+    top: 170px;
+    width: 270px;
+}
+#notes button{
+    cursor: context-menu;
+}
+#notes p{
+    margin: 3px;
+    padding: 3px;
+    text-align: center;
+    font-size: 13px;
+}
+hr{
+    margin: 0px;
+    padding: 0px;
+}
+#buttonContainer > .dropdown {
+    margin-bottom: 30px;
+}
+#buttonContainer > button{
+    color: var(--secondary);
+    width: 270px;
+    height: 30px;
+    margin-bottom: 30px;
+    border: 1px solid var(--secondary);
+    transition: 0.5s ease;
+    cursor: pointer;
+}
+
+#buttonContainer > button:hover, 
+#buttonContainer > .dropdown:hover,
+.row > button:hover {
+    background-color: var(--hove);
+    color: var(--primary);
+}
+
+.row { 
+    display: flex;
+    width: 100%; 
+}
+
+.row > button {
+    color: var(--secondary);
+    height: 30px;
+    margin-bottom:30px;
+    border: 1px solid var(--secondary);
+    transition: 0.5s ease;
+    cursor: pointer;
+    flex: 1; 
+    margin-right: 10px; 
+}
+
+.row > button:last-child {
+    margin-right: 0; 
+} 
+
+
+
+
+
+/* ---------------------body------------------------*/
+#viewContainer {
+    left: 20px;
+    position: relative;
+    width: 1200px;
+    height: 600px;
+}
+
+#drawingCanvas,
+#viewContainer canvas {
+    border: 1px solid var(--secondary);
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+
+/* Dropdown Button Style */
+.dropbtn {
+
+    color: var(--secondary);
+    width: 270px;
+    height: 30px;
+    border: 1px solid var(--secondary);
+    transition: 0.5s ease;
+    cursor: pointer;
+
+    
+}
+
+/* The container for the dropdown content */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 30px;
+    background-color: var(--primary);
+    height: 570px;
+    width: 270px;
+    overflow-y: auto;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+
+/* Dropdown items */
+.dropdown-content a {
+    color:  var(--secondary);
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+/* Change color of dropdown links on hover */
+.dropdown-content a:hover , .dropbtn:hover  {
+    background-color: var(--hove);
+    color: var(--primary);
+}
+
+
+
+#customDropdown,
+#toggle-controls,
+#resetCamera,
+#clear-furniture,
+#notes3d {
+    display: none;
+}
+
+
+
+
+
+
+

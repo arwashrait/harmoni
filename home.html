@@ -1,0 +1,436 @@
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Harmoni</title>
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!-- Google Fonts -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+    />
+<!-- box icons  -->
+<link href='https://unpkg.com/boxicons@2.1.2/css/boxicons.min.css' rel='stylesheet'>  
+
+    <!-- Bootstrap -->
+     
+    <link rel="stylesheet" href="CSS/bootstrap.min.css" />
+    <link rel="stylesheet" href="CSS/all.min.css" />
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="CSS/Header.css" />
+    <link rel="stylesheet" href="CSS/allstyle.css" />
+    <!-- <link rel="stylesheet" href="style.css"> -->
+
+    <!--  Font Awesome -->
+    <link
+      href="../fontawesome-free-6.5.1-web/css/fontawesome.css"
+      rel="stylesheet"
+    />
+    <link
+      href="../fontawesome-free-6.5.1-web/css/brands.css"
+      rel="stylesheet"
+    />
+    <link href="../fontawesome-free-6.5.1-web/css/solid.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <!--------------------------------- Header ------------------------------>
+    <section>
+      <div class="container">
+        <div class="navbar-top">
+          <div class="social-link ic">
+            <a href="https://www.facebook.com/"
+              ><i class="fa-brands fa-facebook-f fa-xl"></i
+            ></a>
+            <a href="https://twitter.com/"
+              ><i class="fa-brands fa-twitter fa-xl"></i
+            ></a>
+            <a href="https://www.google.com.eg/"
+              ><i class="fa-brands fa-google-plus-g fa-xl"></i
+            ></a>
+          </div>
+          <div class="logo">
+            <a class="navbar-brand" href="index1.html">
+              <img id="logo" src="images/logoBlack.png" width="150px" />
+            </a>
+          </div>
+          <div class="d-flex justify-content-around align-items-center ">
+            <i class="fa-regular fa-moon fa-xl " wid id="ModeIcon"></i>
+                       <!-- CART ICON  -->
+            <i class='bx bx-shopping-bag px-4' id="cart-icon"></i>
+          </div>
+            <!-- CART  -->
+            <div class="cart">
+                <h2 class="cart-title">Your Cart</h2>
+
+                <!-- CONTENT  -->
+                <div class="cart-content">
+                </div>
+
+                <!-- TOTAL   -->
+                <div class="total">
+                    <div class="total-title">Total</div>
+                    <div class="total-price">$0</div>
+                </div>
+                <!-- BUY BUTTON  -->
+                <button type="button" class="btn-buy">Buy Now</button>
+                <!-- CART CLOSE  -->
+                <i class='bx bx-x' id="cart-close"></i>
+            </div>
+          </div>
+          </div>
+          
+        
+      
+
+    </section>
+
+    <section>
+      <nav class="navbar navbar-expand-md" id="navbar-color">
+        <div class="container">
+          <div class="collapse navbar-collapse" id="">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link" href="home.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="howitworks.html">How it Works</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">3D Creation</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="pricing.html">Pricing</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="ai.html">AI</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+      <!--------------------------------- content ------------------------------>
+
+      <div class="content text-center p-4">
+        <h5>SMART & INSTANT DESIGN TOOL</h5>
+        <h1>Design Your Interior & Exterior With AI</h1>
+        <p>
+          Use our revolutionary AI-powered design tool to generate photo-like
+          images in seconds.
+          <br />
+          Professionals and individuals can now create unlimited renders of any
+          space.
+        </p>
+        <div id="stardDesignBtn">
+          <button class="rounded" id="myButton">Start Designing For Free</button>
+      </div>
+      <h6 class="p-3">No credit card required</h6>
+  </div>
+
+  <script>
+      document.getElementById("myButton").onclick = function () { window.location.href = "../createRoomFiles/createRoom.html"; };
+  </script>
+    </section>
+    <!--------------------------------- original ------------------------------>
+    <section class="original">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6 text-center p-5">
+            <h5 class="originalH">Orignial Image</h5>
+            <img
+              src="images/original-room.jpg"
+              class="img-fluid rounded-5"
+              alt=""
+            />
+          </div>
+          <div class="col-md-6 text-center p-5">
+            <h5 class="originalH">Interior Design Generated By AI</h5>
+            <img src="images/ai-room.jpg" class="img-fluid rounded-5" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--------------------------------- services ------------------------------>
+    <section class="services">
+      <div class="container">
+        <h3 class="text-center" style="padding-top: 30px">SERVICES WE OFFER</h3>
+        <div class="row" style="margin-top: 50px">
+          <div class="col-md-4 py-3 py-md-0">
+            <div class="card">
+              <img
+                src="images/w4.jpg"
+                alt=""
+                class="card image-top"
+                height="200px"
+              />
+              <div class="card-body">
+                <h5 class="card-titel text-center">CUSTOM MENUS</h5>
+                <p class="text-center">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  Numquam ipsam vitae facere eius modi iure possimus, soluta ea
+                  inventore. Omnis!
+                </p>
+                <div id="btn2" class="text-center"></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 py-3 py-md-0">
+            <div class="card">
+              <img
+                src="images/w1.jpg"
+                alt=""
+                class="card image-top"
+                height="200px"
+              />
+              <div class="card-body">
+                <h5 class="card-titel text-center">SMARTEST WAY</h5>
+                <p class="text-center">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  Numquam ipsam vitae facere eius modi iure possimus, soluta ea
+                  inventore. Omnis!
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 py-3 py-md-0">
+            <div class="card">
+              <img
+                src="images/w2.jpg"
+                alt=""
+                class="card image-top"
+                height="200px"
+              />
+              <div class="card-body">
+                <h5 class="card-titel text-center">USER FRIENDLEY</h5>
+                <p class="text-center">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  Numquam ipsam vitae facere eius modi iure possimus, soluta ea
+                  inventore. Omnis!
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--------------------------------- others ------------------------------>
+
+    <section class="others">
+      <div class="container">
+        <div class="row" style="margin-top: 100px">
+          <div class="col-md-4 py-3 py-md-0">
+            <div class="card" id="tpc">
+              <img src="images/Slide44.jpg" alt="" class="card image-top" />
+              <div class="card-overlay">
+                <h5 class="card-text">Best Choice</h5>
+                <p class="card-text">Lorem ipsum dolor.</p>
+                <!-- <div id="btn2"><button>View More</button></div> -->
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 py-3 py-md-0">
+            <div class="card" id="tpc">
+              <img src="images/slide 6.jpg" alt="" class="card image-top" />
+              <div class="card-overlay">
+                <h5 class="card-titel">Best Rendering</h5>
+                <p class="card-text">Lorem ipsum dolor.</p>
+                <!-- <div id="btn2"><button>View More</button></div> -->
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 py-3 py-md-0">
+            <div class="card" id="tpc">
+              <img src="images/Slide 1.jpg" alt="" class="card image-top" />
+              <div class="card-overlay">
+                <h5 class="card-titel">Less Time</h5>
+                <p class="card-text">Lorem ipsum dolor.</p>
+                <!-- <div id="btn2"><button>View More</button></div> -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--------------------------------- TREANDLY PRODUCTS ------------------------------>
+    <section class="shop container">
+      <h3 class="text-center" style="margin-top: 50px">TREANDLY PRODUCTS</h3>
+
+      <!-- CONTENT  -->
+      <div class="shop-content">
+          <!-- BOX 1 -->
+          <div class="product-box">
+              <img src="images/1.png" alt="" class="product-img">
+              <h2 class="product-title">Best Sofa</h2>
+              <span class="product-price">$79.5</span>
+              <i class='bx bx-shopping-bag add-cart'></i>
+          </div>
+          <!-- BOX 2 -->
+          <div class="product-box">
+              <img src="images/4.png" alt="" class="product-img">
+              <h2 class="product-title">Modern Chair</h2>
+              <span class="product-price">$59.5</span>
+              <i class='bx bx-shopping-bag add-cart'></i>
+          </div>
+          <!-- BOX 3 -->
+          <div class="product-box">
+              <img src="images/6.png" alt="" class="product-img">
+              <h2 class="product-title">New Chair</h2>
+              <span class="product-price">$29.5</span>
+              <i class='bx bx-shopping-bag add-cart'></i>
+          </div>
+          <!-- BOX 4 -->
+          <div class="product-box">
+              <img src="images/7.png" alt="" class="product-img">
+              <h2 class="product-title">Table Chair</h2>
+              <span class="product-price">$105</span>
+              <i class='bx bx-shopping-bag add-cart'></i>
+          </div>
+          <!-- BOX 5 -->
+          <div class="product-box">
+              <img src="images/8.png" alt="" class="product-img">
+              <h2 class="product-title">Hanging Chair</h2>
+              <span class="product-price">$95</span>
+              <i class='bx bx-shopping-bag add-cart'></i>
+          </div>
+          <!-- BOX 6 -->
+          <div class="product-box">
+              <img src="images/5.png" alt="" class="product-img">
+              <h2 class="product-title">New Sofa</h2>
+              <span class="product-price">$1400</span>
+              <i class='bx bx-shopping-bag add-cart'></i>
+          </div>
+          <!-- BOX 7 -->
+          <div class="product-box">
+              <img src="images/2.png" alt="" class="product-img">
+              <h2 class="product-title">Sofa Chair</h2>
+              <span class="product-price">$1700</span>
+              <i class='bx bx-shopping-bag add-cart'></i>
+          </div>
+          <!-- BOX 8 -->
+          <div class="product-box">
+              <img src="images/3.png" alt="" class="product-img">
+              <h2 class="product-title">BEST CHAIR</h2>
+              <span class="product-price">$110.5</span>
+              <i class='bx bx-shopping-bag add-cart'></i>
+          </div>
+      </div>
+  </section>
+    <!--------------------------------- about ------------------------------>
+    <section class="about p-5">
+      <div class="container">
+        <h3 class="text-center" style="margin-top: 50px">ABOUT</h3>
+        <div class="row" style="margin-top: 50px">
+          <div class="col-md-6 py-3 py-md-0">
+            <div class="card">
+              <img src="images/slide 3.jpg" alt="" />
+            </div>
+          </div>
+          <div class="col-md-6 py-3 py-md-0">
+            <h1></h1>
+            <p class="text">
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+              Perferendis veritatis animi aliquam laboriosam velit, esse,
+              blanditiis aspernatur sint est magnam debitis delectus in fuga
+              fugiat repellat dignissimos ipsum necessitatibus corrupti veniam
+              reprehenderit,<span id="dots"> ...</span>
+              <span id="more"
+                >assumenda sapiente expedita labore atque! Sint velit cumque
+                minus pariatur quisquam, beatae ab quo impedit eaque soluta vel
+                laboriosam itaque similique iste ex aut in nihil dolorem
+                consequuntur possimus eligendi eos optio ipsam! Sint ullam
+                voluptate obcaecati asperiores eos vero sed iusto magnam ad, vel
+                repellat quidem? Omnis fugit accusantium, illo quos eos odio
+                consectetur et nemo excepturi deleniti dolorum adipisci dolores
+                delectus possimus libero, sed iusto dolorem? Lorem ipsum dolor
+                sit amet consectetur adipisicing elit. Reiciendis neque
+                distinctio modi dicta ut impedit, vel dolore dolores maiores
+                quis vitae nesciunt ab aut, praesentium facilis necessitatibus
+                odio exercitationem velit..</span
+              >
+            </p>
+            <button onclick="myFunction()" id="myBtn">Read More</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--------------------------------- Footer ------------------------------>
+    <footer class="">
+      <section class="">
+        <div class="container text-center text-md-center mt-5">
+          <!-- Grid row -->
+          <div class="row mt-3">
+            <!-- Grid column -->
+            <div
+              class="mainfooter col-md-3 col-lg-4 col-xl-3 mx-auto mb-4 my-5"
+            >
+              <!-- Content -->
+              <h6 class="text-uppercase fw-bold mb-4">
+                <i class="fas fa-gem me-3"></i>Harmoni
+              </h6>
+              <p>
+                Automatically generate photo-like images of your desired spaces
+                in seconds. Unleash the most advanced AI interior design tool to
+                boost your productivity.
+              </p>
+
+              <div>
+                <a href="" class="me-4 text-reset"
+                  ><i class="fab fa-facebook"></i
+                ></a>
+                <a href="" class="me-4 text-reset"
+                  ><i class="fab fa-twitter"></i
+                ></a>
+                <a href="" class="me-4 text-reset"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+              </div>
+            </div>
+
+            <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4 my-5">
+              <h6 class="text-uppercase fw-bold mb-4">Navigate</h6>
+              <p><a href="index1.html" class="text-reset">Home</a></p>
+              <p><a href="pricing.html" class="text-reset">Pricing</a></p>
+              <p><a href="#" class="text-reset">Login</a></p>
+              <p><a href="#" class="text-reset">SignUp</a></p>
+            </div>
+
+            <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4 my-5">
+              <h6 class="text-uppercase fw-bold mb-4">support Us</h6>
+              <p><a href="#" class="text-reset">FAQ</a></p>
+              <p><a href="#" class="text-reset">Contact Us</a></p>
+              <p><a href="#" class="text-reset">Support Center</a></p>
+              <p><a href="#" class="text-reset">Security</a></p>
+            </div>
+            <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4 my-5">
+              <h6 class="text-uppercase fw-bold mb-4">services</h6>
+              <p><a href="#" class="text-reset">Kitchen</a></p>
+              <p><a href="#" class="text-reset">Bedroom</a></p>
+              <p><a href="#" class="text-reset">Bathroom</a></p>
+              <p><a href="#" class="text-reset">Living Room</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="text-center p-4">
+        © Copyright Harmony. All Rights Reserved
+      </div>
+    </footer>
+
+    <script src="JS/Header.js"></script>
+    <script src="JS/read-more-btn.js"></script>
+    <script src="JS/Cart.js"></script>
+    {% comment %} <script src="../createRoomFiles/createRoomBtn.js"></script> {% endcomment %}
+    <script type="module" src="detail.js"></script>
+
+  </body>
+</html>

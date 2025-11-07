@@ -1,0 +1,97 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+  background-color: var(--primary);
+}
+
+:root {
+  --hove: #68a3d1;
+  --primary: white;
+  --secondary: #181a1b;
+}
+.dark-theme {
+  --primary: 181A1B;
+  --secondary: white;
+}
+
+/* Navbar Top Styles */
+.navbar-top {
+  width: 100%;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: space-between;
+}
+#moonIcon {
+  width: 30px;
+  cursor: pointer;
+}
+.fa-brands,
+.fab {
+  color: var(--secondary);
+  margin-left: 10px;
+  transition: 0.5s ease;
+  cursor: pointer;
+}
+.fa-brands:hover,
+.fab:hover {
+  color: var(--hove);
+}
+
+#navbar-color {
+  background-color: var(--primary);
+}
+
+.navbar-nav {
+  margin: auto;
+}
+
+.nav-link {
+  margin-left: 30px;
+  font-weight: bold;
+  color: var(--secondary);
+  transition: 0.5s ease;
+  cursor: pointer;
+}
+
+.nav-link:hover {
+  color: var(--hove);
+}
+
+/* Footer Styles */
+footer {
+  background-color: var(--primary);
+  color: var(--secondary);
+}
+
+.mainfooter {
+  text-align: left;
+}
+
+footer a {
+  text-decoration: none;
+}
+.sproduct input{
+  width: 50px;
+  height: 40px;
+  padding-left:10px ;
+  font-size: 16px;
+  margin-right: 10px;
+}
+.sproduct input:focus{
+  outline: none;
+}
+.by-btu{
+  width: 30%;
+     height: 50px;
+     border: 1px solid var(--secondary);
+     letter-spacing: 3px;
+     font-weight: bold;
+     transition: 0.5s;
+     cursor: pointer;
+     background: linear-gradient(90.13deg, #a8daff 0.1%, #dd97ff 98.06%);
+  opacity: 1;
+  transition: 0.3s all;
+}
